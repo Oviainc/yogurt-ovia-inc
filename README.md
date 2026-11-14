@@ -1,3 +1,29 @@
+![Ovia Inc — Yogurt showing the Summary of a launch planning meeting: the plan, next steps by person, and your own reminders](docs/assets/yogurt-screenshot.webp)
+
+# Yogurt - Ovia Inc
+
+**Forked from:** [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) | **Licence:** MIT | **Website:** [yogurt.so](https://yogurt.so)
+
+## What this is
+
+Yogurt is private AI meeting notes that stay on your computer. It is a free, open-source alternative to Granola for Mac, Windows and Linux. It records calls without adding a bot to the meeting, turns speech into text as you talk, and writes meeting summaries. Your audio, transcripts and AI processing stay on your computer.
+
+## Story
+
+Yogurt is made by Frigade, and its own README presents it as private AI meeting notes that stay on your computer. That local-first design is the reason it stood out in this week's top-repositories digest email: it records calls without adding a bot to the meeting, and the audio, transcripts and AI processing stay on your computer. With this fork, we are evaluating how private, local meeting notes can support records and meeting documentation, from recording and live transcription to summaries, answers with sources, and export as Markdown.
+
+## Where this project fits
+
+This project fits records and meeting documentation in the OVIA collection, with privacy-first local AI. It sits beside our work on records and document automation, giving us a place to test how meeting notes are captured, summarised and searched without sending audio or transcripts to a cloud service.
+
+## Modifications
+
+Forked from [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt). OVIA modifications are limited to this README section and repository metadata unless stated otherwise. The code is unchanged from the fork point. Credit to the upstream authors. The MIT licence is preserved. This fork is as of 13 November 2026.
+
+Find our main site: [https://oviainc.github.io/ai-services/](https://oviainc.github.io/ai-services/)
+
+---
+
 <p align="center">
   <a href="https://yogurt.so?utm_source=github&utm_medium=readme&utm_campaign=yogurt">
     <img src="docs/assets/readme-header.svg" width="212" height="86" alt="Yogurt. Take note.">
